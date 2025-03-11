@@ -20,6 +20,8 @@ CreateDate
 
 UpdateDate
 
+Photo
+
 ### **<회원정보>**
 
 Email
@@ -29,6 +31,8 @@ Name
 PhoneNumber
 
 Birth
+
+Photo
 
 Trainner
 

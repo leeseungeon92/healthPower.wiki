@@ -22,7 +22,7 @@ UpdateDate
 
 Photo
 
-### **<회원정보>**
+**### <회원정보>**
 
 Email
 
